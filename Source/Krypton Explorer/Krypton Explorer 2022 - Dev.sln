@@ -5,9 +5,9 @@ VisualStudioVersion = 17.0.31825.309
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton Explorer 2022", "Krypton Explorer 2022.csproj", "{04CD6851-B923-4AB3-91E7-A1D8477AFE0E}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{7CAB126C-5ED4-4B37-B7A5-608AF8632488}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{7CAB126C-5ED4-4B37-B7A5-608AF8632488}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Navigator 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Navigator\Krypton.Navigator 2022.csproj", "{496F19DD-1353-46E7-AAA3-56900319349F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Navigator 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Navigator\Krypton.Navigator 2022.csproj", "{496F19DD-1353-46E7-AAA3-56900319349F}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documents", "Documents", "{A8453CA9-B858-4703-9834-085EE544C5EE}"
 	ProjectSection(SolutionItems) = preProject
@@ -271,11 +271,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Docking Flags 2022", "..\Kr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Docking Customized 2022", "..\Krypton Docking Examples\Docking Customized\Docking Customized 2022.csproj", "{8799AB23-5287-4658-8A43-4959F071A8DB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Workspace 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Workspace\Krypton.Workspace 2022.csproj", "{8F99C363-65BD-402A-AE22-C869008A168F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Workspace 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Workspace\Krypton.Workspace 2022.csproj", "{8F99C363-65BD-402A-AE22-C869008A168F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Ribbon 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Ribbon\Krypton.Ribbon 2022.csproj", "{021C495B-DE52-4CFF-BDC5-DBB4D91585AA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Ribbon 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Ribbon\Krypton.Ribbon 2022.csproj", "{021C495B-DE52-4CFF-BDC5-DBB4D91585AA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Docking 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Docking\Krypton.Docking 2022.csproj", "{7D6221DC-1154-4827-86F9-386FA66B0E78}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Docking 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Docking\Krypton.Docking 2022.csproj", "{7D6221DC-1154-4827-86F9-386FA66B0E78}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonToggleSwitch Examples 2022", "..\Krypton Toolkit Examples\KryptonToggleSwitch Examples\KryptonToggleSwitch Examples 2022.csproj", "{DD2AE407-A9EB-EA12-A47A-E4C5766EE267}"
 EndProject

@@ -1,4 +1,4 @@
-﻿<Solution>
+<Solution>
   <Configurations>
     <BuildType Name="Canary" />
     <BuildType Name="Debug" />
@@ -7,14 +7,24 @@
     <BuildType Name="Release" />
   </Configurations>
   <Folder Name="/Linked Projects/">
-    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Interop/Krypton.Interop.csproj" />
-    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Resources/Krypton.Resources.csproj" />
-    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
-    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Drawing/Krypton.Drawing.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Interop/Krypton.Interop.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Resources/Krypton.Resources.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Utilities/Krypton.Drawing/Krypton.Drawing.csproj" />
   </Folder>
   <Folder Name="/Solution Items/">
     <File Path="README.md" />
   </Folder>
+  <Project Path="CustomThemeGeneratorExample/CustomThemeGeneratorExample.csproj" Id="32b82a2d-9e74-4f07-a59b-f0f4838ddae9">
+    <BuildType Solution="Canary|*" Project="Release" />
+    <BuildType Solution="Installer|*" Project="Debug" />
+    <BuildType Solution="Nightly|*" Project="Release" />
+  </Project>
+  <Project Path="KryptonColorPickerExample/KryptonColorPickerExample.csproj" Id="d5dbbcd6-74bd-4c7e-b196-26d863800bff">
+    <BuildType Solution="Canary|*" Project="Release" />
+    <BuildType Solution="Installer|*" Project="Debug" />
+    <BuildType Solution="Nightly|*" Project="Release" />
+  </Project>
   <Project Path="KryptonSVGPictureBox Example/KryptonSVGPictureBox Example.csproj">
     <BuildType Solution="Canary|*" Project="Release" />
     <BuildType Solution="Installer|*" Project="Debug" />

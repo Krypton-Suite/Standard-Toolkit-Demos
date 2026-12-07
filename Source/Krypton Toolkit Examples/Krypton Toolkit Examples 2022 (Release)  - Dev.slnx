@@ -3,7 +3,7 @@
     <File Path=".editorconfig" />
     <File Path="README.md" />
   </Folder>
-  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
   <Project Path="ButtonSpec Playground/ButtonSpec Playground 2022.csproj" />
   <Project Path="Child Control Stack/Child Control Stack 2022.csproj" />
   <Project Path="Custom Control using Palettes/Custom Control using Palettes 2022.csproj" />

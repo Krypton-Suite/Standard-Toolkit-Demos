@@ -24,8 +24,8 @@
     </ItemGroup>
     <PropertyGroup>
         <!-- Main Demos clone is four levels up; a git worktree under .worktrees\ is six. -->
-        <KryptonToolkitRepo Condition="'$(KryptonToolkitRepo)' == '' And Exists('..\..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Toolkit\Krypton.Toolkit 2022.csproj')">..\..\..\..\Standard-Toolkit</KryptonToolkitRepo>
-        <KryptonToolkitRepo Condition="'$(KryptonToolkitRepo)' == '' And Exists('..\..\..\..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Toolkit\Krypton.Toolkit 2022.csproj')">..\..\..\..\..\..\Standard-Toolkit</KryptonToolkitRepo>
+        <KryptonToolkitRepo Condition="'$(KryptonToolkitRepo)' == '' And Exists('..\..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj')">..\..\..\..\Standard-Toolkit</KryptonToolkitRepo>
+        <KryptonToolkitRepo Condition="'$(KryptonToolkitRepo)' == '' And Exists('..\..\..\..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj')">..\..\..\..\..\..\Standard-Toolkit</KryptonToolkitRepo>
         <KryptonToolkitRepo Condition="'$(KryptonToolkitRepo)' == ''">..\..\..\..\Standard-Toolkit</KryptonToolkitRepo>
     </PropertyGroup>
     <Choose>
@@ -37,9 +37,9 @@
         </When>
         <Otherwise>
             <ItemGroup>
-                <ProjectReference Include="$(KryptonToolkitRepo)\Source\Krypton Components\Krypton.Toolkit\Krypton.Toolkit 2022.csproj" />
-                <ProjectReference Include="$(KryptonToolkitRepo)\Source\Krypton Components\Krypton.Toolkit.Utilities\Krypton.Toolkit.Utilities.csproj" />
-                <ProjectReference Include="$(KryptonToolkitRepo)\Source\Krypton Components\Krypton.Themes\Krypton.Themes.csproj" />
+                <ProjectReference Include="$(KryptonToolkitRepo)\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj" />
+                <ProjectReference Include="$(KryptonToolkitRepo)\Source\Krypton Components\Utilities\Krypton.Toolkit.Utilities\Krypton.Toolkit.Utilities.csproj" />
+                <ProjectReference Include="$(KryptonToolkitRepo)\Source\Krypton Components\Core\Krypton.Themes\Krypton.Themes.csproj" />
             </ItemGroup>
         </Otherwise>
     </Choose>
