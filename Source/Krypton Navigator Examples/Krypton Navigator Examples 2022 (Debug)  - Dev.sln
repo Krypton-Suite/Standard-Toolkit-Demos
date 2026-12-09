@@ -33,9 +33,9 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Navigator Context Menus 202
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Per-Tab Buttons 2022", "Per-Tab Buttons\Per-Tab Buttons 2022.csproj", "{82003863-6059-49A4-AC05-3A4A5328049A}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{3A5EDC25-43EB-415F-89C7-DC885015E9CC}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{3A5EDC25-43EB-415F-89C7-DC885015E9CC}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Navigator 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Navigator\Krypton.Navigator 2022.csproj", "{8A7F6F77-A26E-4FE4-9EC6-DBB6C8DAAD12}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Navigator 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Navigator\Krypton.Navigator 2022.csproj", "{8A7F6F77-A26E-4FE4-9EC6-DBB6C8DAAD12}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D395B1A6-68BB-43F3-A2AF-AACAA36BA922}"
 	ProjectSection(SolutionItems) = preProject

@@ -2,8 +2,8 @@
   <Folder Name="/Solution Items/">
     <File Path="README.md" />
   </Folder>
-  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Navigator/Krypton.Navigator 2022.csproj" />
-  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Navigator/Krypton.Navigator 2022.csproj" />
+  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
   <Project Path="Basic Events/Basic Events 2022.csproj" />
   <Project Path="Expanding Pages/Expanding Pages 2022.csproj" />
   <Project Path="Navigator Context Menus/Navigator Context Menus 2022.csproj" />

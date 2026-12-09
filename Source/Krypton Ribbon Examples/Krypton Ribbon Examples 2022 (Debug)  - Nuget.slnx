@@ -3,7 +3,7 @@
     <File Path="../.editorconfig" />
     <File Path="README.md" />
   </Folder>
-  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Workspace/Krypton.Workspace 2022.csproj" />
+  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Workspace/Krypton.Workspace 2022.csproj" />
   <Project Path="Application Menu/Application Menu 2022.csproj" />
   <Project Path="Auto Shrinking Groups/Auto Shrinking Groups 2022.csproj" />
   <Project Path="Contextual Tabs/Contextual Tabs 2022.csproj" />
