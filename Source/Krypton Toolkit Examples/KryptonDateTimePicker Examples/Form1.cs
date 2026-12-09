@@ -27,9 +27,12 @@ public partial class Form1 : Form
         _ = dtpNormalLong.ViewManager;
     }
 
-    private void Form1_Load(object sender, EventArgs e) =>
+    private void Form1_Load(object sender, EventArgs e)
+    {
+        dtpShowTime.Value = new DateTime(2026, 11, 24, 14, 30, 0);
         // Setup the property grid to edit this date time picker control
         propertyGrid.SelectedObject = new KryptonDateTimePickerProxy(dtpNormalLong);
+    }
 
     private void dtp_Enter(object sender, EventArgs e) =>
         // Setup the property grid to edit this date time picker control
@@ -264,6 +267,18 @@ public class KryptonDateTimePickerProxy
     {
         get => _dateTimePicker.ShowUpDown;
         set => _dateTimePicker.ShowUpDown = value;
+    }
+
+    /// <summary>
+    /// Gets or sets whether a time of day is shown and edited with the date.
+    /// </summary>
+    [Category("Behavior")]
+    [Description("When true, the value shows a time of day and the drop-down can edit that time.")]
+    [DefaultValue(false)]
+    public bool ShowTime
+    {
+        get => _dateTimePicker.ShowTime;
+        set => _dateTimePicker.ShowTime = value;
     }
 
     /// <summary>

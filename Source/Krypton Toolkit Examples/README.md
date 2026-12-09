@@ -172,6 +172,8 @@ There are 2 set of solutions in these projects:
 ![KryptonDataGridView Examples](KryptonDataGridView%20Examples/example.gif)
 ## KryptonDateTimePicker
 ![KryptonDateTimePicker Examples](KryptonDateTimePicker%20Examples/example.png)
+![KryptonDateTimePicker ShowTime (Microsoft 365 Blue)](KryptonDateTimePicker%20Examples/example-showtime-light.png)
+![KryptonDateTimePicker ShowTime (Microsoft 365 Black Dark Mode)](KryptonDateTimePicker%20Examples/example-showtime-dark.png)
 ## KryptonDomainUpDown
 ![KryptonDomainUpDown Examples](KryptonDomainUpDown%20Examples/example.png)
 ## KryptonDropButton
