@@ -41,7 +41,7 @@
 
 		<DirectoryRef Id="ProgramMenuDir">
 			<Component Id="ProgramMenuDir2" Guid="11234567-7E98-44CE-B049-C477CC0A2B01">
-				<Shortcut Id="KryptonToolkitDemos_Shortcut" Name="Krypton Toolkit Demos" Description="Krypton Toolkit Demos Launch Application" Target="[KryptonToolkitDemosDir]\Krypton Explorer.exe" WorkingDirectory="KryptonToolkitDemosDir" IconIndex="0" />
+				<Shortcut Id="KryptonToolkitDemos_Shortcut" Name="Krypton Toolkit Demos" Description="Krypton Toolkit Demos Launch Application" Target="[INSTALLFOLDER]\Krypton Explorer.exe" WorkingDirectory="INSTALLFOLDER" IconIndex="0" />
 				<RemoveFolder Id="ProgramMenuDir" On="uninstall" />
 				<RegistryValue Root="HKCU" Key="Software\Microsoft\KryptonToolkitDemos_Shortcut" Name="installed" Type="integer" Value="1" KeyPath="yes" />
 			</Component>
@@ -54,7 +54,7 @@
 		</Feature>
 
 		<!-- Get the install to skip a few steps -->
-		<Property Id="WIXUI_INSTALLDIR" Value="KryptonToolkitDemosDir" />
+		<Property Id="WIXUI_INSTALLDIR" Value="INSTALLFOLDER" />
 		<ui:WixUI Id="WixUI_InstallDir" />
 
 		<UIRef Id="WixUI_ErrorProgressText" />
@@ -65,7 +65,7 @@
 			<Directory Id="ProgramMenuDir" Name="Krypton Toolkit Demos" />
 		</StandardDirectory>
 		<StandardDirectory Id="CommonAppDataFolder">
-			<Directory Id="KryptonToolkitDemosDir" Name="Krypton Toolkit Demos net48" />
+			<Directory Id="INSTALLFOLDER" Name="Krypton Toolkit Demos net48" />
 		</StandardDirectory>
 	</Package>
 

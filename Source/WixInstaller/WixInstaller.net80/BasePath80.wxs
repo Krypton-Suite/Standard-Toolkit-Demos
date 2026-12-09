@@ -1,6 +1,6 @@
 ﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
     <Fragment>
-        <DirectoryRef Id="KryptonToolkitDemosDir">
+        <DirectoryRef Id="INSTALLFOLDER">
             <Component Id="cmpVjRc2Z4NcTgm5aSZDDadu3h9OCs" Guid="*">
                 <File Id="filWZ_ARTdr0niQ8tMwwy8tL3b8Qwk" KeyPath="yes" Source="$(var.BasePath80)\Advanced Page Drag and Drop.deps.json" />
             </Component>

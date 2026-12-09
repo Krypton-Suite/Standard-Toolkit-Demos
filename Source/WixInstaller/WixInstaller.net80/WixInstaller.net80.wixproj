@@ -29,7 +29,7 @@
       <LinkerBaseInputPaths>..\..\..\Binaries\Krypton Demos\Release\net8.0-windows</LinkerBaseInputPaths>
       <DefineConstants>BasePath80=..\..\..\Binaries\Krypton Demos\Release\net8.0-windows</DefineConstants>
     </PropertyGroup>
-    <HeatDirectory OutputFile="BasePath80.wxs" DirectoryRefId="KryptonToolkitDemosDir" ComponentGroupName="BasePath80" SuppressCom="true" Directory="..\..\..\Binaries\Krypton Demos\Release\net8.0-windows" SuppressFragments="true" SuppressRegistry="true" SuppressRootDirectory="true" AutoGenerateGuids="true" GenerateGuidsNow="true" ToolPath="$(WixToolPath)" PreprocessorVariable="var.BasePath80" Transforms="..\RemovePdbs.xslt" />
+    <HeatDirectory OutputFile="BasePath80.wxs" DirectoryRefId="INSTALLFOLDER" ComponentGroupName="BasePath80" SuppressCom="true" Directory="..\..\..\Binaries\Krypton Demos\Release\net8.0-windows" SuppressFragments="true" SuppressRegistry="true" SuppressRootDirectory="true" AutoGenerateGuids="true" GenerateGuidsNow="true" ToolPath="$(WixToolPath)" PreprocessorVariable="var.BasePath80" Transforms="..\RemovePdbs.xslt" />
   </Target>
   <Import Project="..\packages\WixToolset.Heat.4.0.6\build\WixToolset.Heat.targets" Condition="Exists('..\packages\WixToolset.Heat.4.0.6\build\WixToolset.Heat.targets')" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">

@@ -4,7 +4,7 @@
 
 	<Fragment>
 
-		<DirectoryRef Id="KryptonToolkitDemosDir" />
+		<DirectoryRef Id="INSTALLFOLDER" />
 
 
 		<util:CloseApplication CloseMessage="yes" Id="CloseKryptonToolkitDemosApp" Target="Krypton Explorer.exe" RebootPrompt="no" />
