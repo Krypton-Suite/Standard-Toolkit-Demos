@@ -1,8 +1,8 @@
-﻿<Project ToolsVersion="4.0">
+<Project ToolsVersion="4.0">
   <Import Project="Sdk.props" Sdk="WixToolset.Sdk" Version="4.0.1" />
   <PropertyGroup>
-    <OutputName>Samples.v100.24.12.344-beta.Net90</OutputName>
-    <ProjectGuid>{196eea81-fd87-4a46-b370-33268766e2b6}</ProjectGuid>
+    <OutputName>Samples.v100.24.12.344-beta.Net11</OutputName>
+    <ProjectGuid>{0d7afb29-b821-4bd4-b55a-7f9099b1392c}</ProjectGuid>
     <NuGetPackageImportStamp>
     </NuGetPackageImportStamp>
   </PropertyGroup>
@@ -21,15 +21,15 @@
     <Content Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="WixInstaller.net90.wax" />
+    <Content Include="WixInstaller.net11.wax" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="WixToolset.Sdk" Version="4.0.1" />
   <Target Name="BeforeBuild">
     <PropertyGroup>
-      <LinkerBaseInputPaths>..\..\..\Binaries\Krypton Demos\Release\net9.0-windows</LinkerBaseInputPaths>
-      <DefineConstants>BasePath90=..\..\..\Binaries\Krypton Demos\Release\net9.0-windows</DefineConstants>
+      <LinkerBaseInputPaths>..\..\..\Binaries\Krypton Demos\Release\net11.0-windows</LinkerBaseInputPaths>
+      <DefineConstants>BasePath11=..\..\..\Binaries\Krypton Demos\Release\net11.0-windows</DefineConstants>
     </PropertyGroup>
-    <HeatDirectory OutputFile="BasePath90.wxs" DirectoryRefId="INSTALLFOLDER" ComponentGroupName="BasePath90" SuppressCom="true" Directory="..\..\..\Binaries\Krypton Demos\Release\net9.0-windows" SuppressFragments="true" SuppressRegistry="true" SuppressRootDirectory="true" AutoGenerateGuids="true" GenerateGuidsNow="true" ToolPath="$(WixToolPath)" PreprocessorVariable="var.BasePath90" Transforms="..\RemovePdbs.xslt" />
+    <HeatDirectory OutputFile="BasePath11.wxs" DirectoryRefId="INSTALLFOLDER" ComponentGroupName="BasePath11" SuppressCom="true" Directory="..\..\..\Binaries\Krypton Demos\Release\net11.0-windows" SuppressFragments="true" SuppressRegistry="true" SuppressRootDirectory="true" AutoGenerateGuids="true" GenerateGuidsNow="true" ToolPath="$(WixToolPath)" PreprocessorVariable="var.BasePath11" Transforms="..\RemovePdbs.xslt" />
   </Target>
   <Import Project="..\packages\WixToolset.Heat.4.0.6\build\WixToolset.Heat.targets" Condition="Exists('..\packages\WixToolset.Heat.4.0.6\build\WixToolset.Heat.targets')" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
