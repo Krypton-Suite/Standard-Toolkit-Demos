@@ -11,4 +11,8 @@ xmlns:wix="http://wixtoolset.org/schemas/v4/wxs">
   <xsl:key name="service-search" match="wix:Component[contains(wix:File/@Source, '.pdb')]" use="@Id" />
   <xsl:template match="wix:Component[key('service-search', @Id)]" />
   <xsl:template match="wix:ComponentRef[key('service-search', @Id)]" />
+  <!-- Stable id so Package Version can bind !(bind.fileVersion.Krypton.Toolkit.dll). -->
+  <xsl:template match="wix:File[substring(@Source, string-length(@Source) - string-length('\Krypton.Toolkit.dll') + 1) = '\Krypton.Toolkit.dll']/@Id">
+    <xsl:attribute name="Id">Krypton.Toolkit.dll</xsl:attribute>
+  </xsl:template>
 </xsl:stylesheet>

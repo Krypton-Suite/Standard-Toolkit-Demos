@@ -2,8 +2,7 @@
 	<!-- do not change this ever !-->
 	<?define UpgradeCode = "BCFBC44B-35BD-4439-8D49-79F6FCFDED32" ?>
 
-	<?define Version = "100.24.12.344" ?>
-	<!--"!(bind.FileVersion.Krypton.Toolkit.dll)" -->
+	<?define Version = "!(bind.fileVersion.Krypton.Toolkit.dll)" ?>
 
 	<?define ProductName = "Krypton Toolkit Demo Net12 Apps"?>
 
