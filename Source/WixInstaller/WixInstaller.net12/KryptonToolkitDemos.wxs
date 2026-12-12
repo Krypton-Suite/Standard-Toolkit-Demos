@@ -1,10 +1,10 @@
-﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:util="http://wixtoolset.org/schemas/v4/wxs/util">
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:util="http://wixtoolset.org/schemas/v4/wxs/util">
 
-	<?define KryptonToolkitDemosSource=$(sys.SOURCEFILEDIR)..\..\..\Standard-Toolkit\Bin\Release\net80?>
+	<?define KryptonToolkitDemosSource=$(sys.SOURCEFILEDIR)..\..\..\Binaries\Krypton Demos\Release\net12.0-windows?>
 
 	<Fragment>
 
-		<DirectoryRef Id="KryptonToolkitDemosDir" />
+		<DirectoryRef Id="INSTALLFOLDER" />
 
 
 		<util:CloseApplication CloseMessage="yes" Id="CloseKryptonToolkitDemosApp" Target="Krypton Explorer.exe" RebootPrompt="no" />
