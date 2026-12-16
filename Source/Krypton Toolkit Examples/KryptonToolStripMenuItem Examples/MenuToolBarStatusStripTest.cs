@@ -48,7 +48,7 @@ public partial class MenuToolBarStatusStripTest : KryptonForm
             // Reset to palette defaults when manually stopped
             if (statusStrip1 is Krypton.Toolkit.KryptonStatusStrip kss)
             {
-                kss.StateCommon.Color1 = GlobalStaticValues.EMPTY_COLOR;
+                kss.StateCommon.Color1 = SharedStaticValues.EMPTY_COLOR;
                 kss.StateCommon.Color2 = GlobalStaticValues.EMPTY_COLOR;
                 kss.StateCommon.ColorStyle = PaletteColorStyle.Inherit;
                 kss.StateCommon.ColorAngle = -1f;
