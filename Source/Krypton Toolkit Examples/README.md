@@ -16,6 +16,7 @@
 	* [KryptonBorderEdge Examples](#kryptonborderedge-examples)
 	* [KryptonBreadCrumb Examples](#kryptonbreadcrumb-examples)
 	* [KryptonButton Examples](#kryptonbutton-examples)
+	* [KryptonCaptionForm](#kryptoncaptionform)
 	* [Krypton UAC Button](#krypton-uac-button)
 	* [KryptonAboutToolkit Example](#krypton-about-toolkit-example)
 	* [KryptonAnalogueGauge](#kryptonanaloguegauge)
@@ -142,6 +143,8 @@ There are 2 set of solutions in these projects:
 ## KryptonButton Examples
 ![KryptonButton Examples](KryptonButton%20Examples/example.png)
 ![KryptonSplitButton](KryptonButton%20Examples/KryptonSplitButtonDemo.gif)
+## KryptonCaptionForm
+![KryptonCaptionForm Examples](KryptonCaptionForm%20Example/example.png)
 ## Krypton UAC Button
 ![Krypton UAC Button](Krypton%20UAC%20Button/UACButtonUsage.gif)
 ## Krypton About Toolkit Example
