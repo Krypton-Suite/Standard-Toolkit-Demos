@@ -622,6 +622,10 @@ public partial class Main : KryptonForm
 
     private void linkKryptonToggleSwitch_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Toggle Switch Examples");
 
+    private void linkKryptonAnalogueGauge_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Analogue Gauge Examples");
+
+    private void linkKryptonEqualizer_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Equalizer Examples");
+
     private void linkKryptonRating_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Rating Examples");
 
     private void linkKryptonTagInput_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Tag Input Example");

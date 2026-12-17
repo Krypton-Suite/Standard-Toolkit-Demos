@@ -1,0 +1,6 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+    <Fragment>
+        <DirectoryRef Id="INSTALLFOLDER" />
+        <ComponentGroup Id="BasePath12" />
+    </Fragment>
+</Wix>
