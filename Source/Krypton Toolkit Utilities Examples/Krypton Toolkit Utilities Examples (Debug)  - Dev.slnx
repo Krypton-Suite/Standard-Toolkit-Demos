@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Libraries/">
     <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Shared/Krypton.Themes/Krypton.Themes.csproj" />
     <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Utilities/Krypton.Toolkit.Utilities/Krypton.Toolkit.Utilities.csproj" />
   </Folder>
   <Folder Name="/Solution Items/">
