@@ -85,7 +85,10 @@ public partial class Form1 : KryptonCaptionForm
             Text = "Caption",
             AutoSize = true
         };
-        KryptonFormCaptionItems captionItems = new KryptonFormCaptionItems
+       
+        /*
+         * KryptonFormCaptionItems captionItems = new KryptonFormCaptionItems
+         
         {
             OwnerForm = this
         };
@@ -123,6 +126,7 @@ public partial class Form1 : KryptonCaptionForm
 
         // Setup the property grid to edit this form
         propertyGrid.SelectedObject = new KryptonFormProxy(this);
+        */
     }
 
     private void btnUseThemeWidths_Click(object sender, EventArgs e) => UseThemeFormChromeBorderWidth = btnUseThemeWidths.Checked;
@@ -161,6 +165,7 @@ public class KryptonFormProxy
         set => _form.Icon = value;
     }
 
+    /*
     [Category("Visuals")]
     [Description("Edge of the caption used by the caption text box.")]
     [DefaultValue(FormCaptionTextBoxEdge.Right)]
@@ -169,6 +174,7 @@ public class KryptonFormProxy
         get => _form.CaptionTextBoxEdge;
         set => _form.CaptionTextBoxEdge = value;
     }
+    */
 
     [Category("Visuals")]
     [Description("Should custom chrome be allowed for this KryptonForm instance.")]
