@@ -17,11 +17,11 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Navigator + FloatingWindows
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "External Drag To Docking 2022", "External Drag To Docking\External Drag To Docking 2022.csproj", "{7BE1440A-6144-4B4C-90D7-E101E99478EE}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{93A4D06F-3728-43D5-BDF8-80E54092AE6A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{93A4D06F-3728-43D5-BDF8-80E54092AE6A}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Docking 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Docking\Krypton.Docking 2022.csproj", "{22A555A6-267C-4CDA-9A1A-C73D202D7D4E}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Docking 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Docking\Krypton.Docking 2022.csproj", "{22A555A6-267C-4CDA-9A1A-C73D202D7D4E}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Ribbon 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Ribbon\Krypton.Ribbon 2022.csproj", "{6FCFCF42-C136-41AD-9E1A-2D04AB095A43}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Ribbon 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Ribbon\Krypton.Ribbon 2022.csproj", "{6FCFCF42-C136-41AD-9E1A-2D04AB095A43}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{1D2DC9BD-15A0-41A0-AA21-044EDE31EFF2}"
 	ProjectSection(SolutionItems) = preProject
@@ -29,9 +29,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		README.md = README.md
 	EndProjectSection
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Navigator 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Navigator\Krypton.Navigator 2022.csproj", "{ACEA756E-B3A3-4DB4-8D69-94BAA681C0F5}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Navigator 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Navigator\Krypton.Navigator 2022.csproj", "{ACEA756E-B3A3-4DB4-8D69-94BAA681C0F5}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Workspace 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Workspace\Krypton.Workspace 2022.csproj", "{86D517A9-4519-4334-B5D0-F06642B894AA}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Workspace 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Workspace\Krypton.Workspace 2022.csproj", "{86D517A9-4519-4334-B5D0-F06642B894AA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

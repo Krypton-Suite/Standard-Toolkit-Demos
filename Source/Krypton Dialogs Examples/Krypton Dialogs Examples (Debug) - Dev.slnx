@@ -1,0 +1,22 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Canary" />
+    <BuildType Name="Debug" />
+    <BuildType Name="Installer" />
+    <BuildType Name="LTS" />
+    <BuildType Name="Nightly" />
+    <BuildType Name="RC" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Folder Name="/Libraries/">
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Utilities/Krypton.Dialogs/Krypton.Dialogs.csproj" />
+  </Folder>
+  <Project Path="FileOperationsExamples/FileOperationsExamples.csproj">
+    <BuildType Solution="Canary|*" Project="Release" />
+    <BuildType Solution="Installer|*" Project="Debug" />
+    <BuildType Solution="LTS|*" Project="Debug" />
+    <BuildType Solution="Nightly|*" Project="Release" />
+    <BuildType Solution="RC|*" Project="Debug" />
+  </Project>
+</Solution>

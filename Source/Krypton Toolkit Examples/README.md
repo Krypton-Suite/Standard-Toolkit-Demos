@@ -1,4 +1,4 @@
-<!-- Start Document Outline -->
+﻿<!-- Start Document Outline -->
 
 * [Toolkit Examples](#toolkit-examples)
 	* [ButtonSpec Playground](#buttonspec-playground)
@@ -16,8 +16,11 @@
 	* [KryptonBorderEdge Examples](#kryptonborderedge-examples)
 	* [KryptonBreadCrumb Examples](#kryptonbreadcrumb-examples)
 	* [KryptonButton Examples](#kryptonbutton-examples)
+	* [KryptonCaptionForm](#kryptoncaptionform)
 	* [Krypton UAC Button](#krypton-uac-button)
 	* [KryptonAboutToolkit Example](#krypton-about-toolkit-example)
+	* [KryptonAnalogueGauge](#kryptonanaloguegauge)
+	* [KryptonEqualizer](#kryptonequalizer)
 	* [KryptonCheckBox Examples](#kryptoncheckbox-examples)
 	* [KryptonCheckButton Examples](#kryptoncheckbutton-examples)
 	* [KryptonCheckedListBox Examples](#kryptoncheckedlistbox-examples)
@@ -48,17 +51,21 @@
 	* [KryptonListView](#kryptonlistview)
 	* [KryptonMaskedTextBox](#kryptonmaskedtextbox)
 	* [KryptonMenuAndToolStrip](#kryptonmenuandtoolstrip)
+	* [KryptonMenuBar](#kryptonmenubar)
 	* [KryptonMessageBox](#kryptonmessagebox)
 	* [KryptonMonthCalendar](#kryptonmonthcalendar)
 	* [KryptonNumericUpDown](#kryptonnumericupdown)
 	* [KryptonOpenFileDialog](#kryptonopenfiledialog)
 	* [KryptonOutlookGrid](#kryptonoutlookgrid)
 	* [KryptonPalette](#kryptonpalette)
+	* [Krypton Palette Author](#krypton-palette-author)
 	* [KryptonPanel](#kryptonpanel)
 	* [KryptonPrintDialog](#kryptonprintdialog)
 	* [KryptonProgressBar](#kryptonprogressbar)
 	* [KryptonPropertyGrid](#kryptonpropertygrid)
 	* [KryptonRadioButton](#kryptonradiobutton)
+	* [KryptonRating](#kryptonrating)
+	* [KryptonTagInput](#kryptontaginput)
 	* [KryptonRichTextBox](#kryptonrichtextbox)
 	* [KryptonSaveFileDialog](#kryptonsavefiledialog)
 	* [KryptonScrollBar](#kryptonscrollbar)
@@ -122,6 +129,13 @@ There are 2 set of solutions in these projects:
 - Automatically filled ComboBox with events to change the theme when selection changes:
 ![Krypton Theme Selector](Krypton%20Theme%20Selector/Example.png)
 
+## KryptonAnalogueGauge
+![KryptonAnalogueGauge Examples](KryptonAnalogueGauge%20Examples/example.png)
+
+## KryptonEqualizer
+![KryptonEqualizer Examples](Krypton%20Equalizer%20Examples/example-light.png)
+![KryptonEqualizer Examples dark](Krypton%20Equalizer%20Examples/example-dark.png)
+
 ## KryptonBorderEdge Examples
 ![KryptonBorderEdge Examples](KryptonBorderEdge%20Examples/example.png)
 ## KryptonBreadCrumb Examples
@@ -129,6 +143,8 @@ There are 2 set of solutions in these projects:
 ## KryptonButton Examples
 ![KryptonButton Examples](KryptonButton%20Examples/example.png)
 ![KryptonSplitButton](KryptonButton%20Examples/KryptonSplitButtonDemo.gif)
+## KryptonCaptionForm
+![KryptonCaptionForm Examples](KryptonCaptionForm%20Example/example.png)
 ## Krypton UAC Button
 ![Krypton UAC Button](Krypton%20UAC%20Button/UACButtonUsage.gif)
 ## Krypton About Toolkit Example
@@ -143,6 +159,8 @@ There are 2 set of solutions in these projects:
 ![KryptonCheckSet Examples](KryptonCheckSet%20Examples/example.png)
 ## KryptonColorButton Examples
 ![KryptonColorButton Examples](KryptonColorButton%20Examples/example.png)
+![KryptonColorButton live preview (Microsoft 365 Blue)](KryptonColorButton%20Examples/live-preview-light.png)
+![KryptonColorButton live preview (Microsoft 365 Black Dark Mode)](KryptonColorButton%20Examples/live-preview-dark.png)
 ## KryptonColorDialog
 ![KryptonColorDialog Example](KryptonColorDialog%20Example/example.png)
 ## KryptonComboBox
@@ -157,6 +175,8 @@ There are 2 set of solutions in these projects:
 ![KryptonDataGridView Examples](KryptonDataGridView%20Examples/example.gif)
 ## KryptonDateTimePicker
 ![KryptonDateTimePicker Examples](KryptonDateTimePicker%20Examples/example.png)
+![KryptonDateTimePicker ShowTime (Microsoft 365 Blue)](KryptonDateTimePicker%20Examples/example-showtime-light.png)
+![KryptonDateTimePicker ShowTime (Microsoft 365 Black Dark Mode)](KryptonDateTimePicker%20Examples/example-showtime-dark.png)
 ## KryptonDomainUpDown
 ![KryptonDomainUpDown Examples](KryptonDomainUpDown%20Examples/example.png)
 ## KryptonDropButton
@@ -167,6 +187,8 @@ There are 2 set of solutions in these projects:
 ![KryptonFontDialog Example](KryptonFontDialog%20Example/example.png)
 ## KryptonForm
 ![KryptonForm Examples](KryptonForm%20Examples/example.gif)
+
+The example inherits `KryptonCaptionForm`. A `KryptonFormCaptionItems` component hosts a button on the left and a text box on the right. Each item has its own edge. The toolbar cycles the button through left, centre, and right. For a single text box only, assign `CaptionTextBox` instead.
 ## KryptonFormFading
 ![KryptonFormFading Example](KryptonFormFading%20Example/Example.gif)
 ## KryptonGroup
@@ -191,11 +213,16 @@ There are 2 set of solutions in these projects:
 - If you want a standard List then use `ListBox` or `CheckedListBox`
 - If you want a Details view then use a `DataGrid`
 - This implements LargIcons / Small Icons / Tiles with and without checkboxes as allowed
+- Virtual mode (#3847): `VirtualMode`, `VirtualListSize`, `RetrieveVirtualItem` — open **Virtual Mode (#3847)…** on the Krypton list
 ![KryptonListView Examples](KryptonListView%20Examples/example.png)
 ## KryptonMaskedTextBox
 ![KryptonMaskedTextBox Examples](KryptonMaskedTextBox%20Examples/example.png)
 ## KryptonMenuAndToolStrip
 ![KryptonMenuAndToolStrip Examples](KryptonMenuAndToolStrip%20Examples/example.gif)
+
+Independent `SchemeBaseColors` slots for menu, tool, status, and menu-item text ([#1100](https://github.com/Krypton-Suite/Standard-Toolkit/issues/1100)). Use **Contrast demo** to paint each family a different colour, then change one picker at a time. Empty slots keep the historic ColorTable alias.
+## KryptonMenuBar
+Native `KryptonMenuBar` (not a ToolStrip subclass) compared with `KryptonMenuStrip` and WinForms `MenuStrip`. Assign to `KryptonForm.MenuBar` for shortcuts and Alt activation. See issue [#4242](https://github.com/Krypton-Suite/Standard-Toolkit/issues/4242).
 ## [KryptonMessageBox
 ![KryptonMessageBox Examples](KryptonMessageBox%20Examples/example.png)
 ![KryptonMessageBox Examples](KryptonMessageBox%20Examples/KryptonMessageBoxWrapLabelExample.gif)
@@ -209,16 +236,28 @@ There are 2 set of solutions in these projects:
 ![KryptonOutlookGrid Example](KryptonOutlookGrid%20Example/KryptonOutlookGridExample.png)
 ## KryptonPalette
 ![KryptonPalette Examples](KryptonPalette%20Examples/example.gif)
+
+Issue #2117: Import/Export dialogs default to `.kthemex` (the same `KryptonPalette` XML as `.xml`). Use **Export .kthemex XML** / **Export native .ktheme** on the example form; `*.xml` remains listed. **Convert XML to .kthemex** rewrites a legacy `.xml` via `KryptonPaletteFile.Convert`. **Export .ktheme collection** stores several named themes in one binary file. **Collection folder to .ktheme** stores a directory tree as path-named themes. **Edit .ktheme collection** adds `.kthemex` files and removes named themes. `KryptonPaletteFileComboBox` / `KryptonPaletteFileTreeView` list exported files from that folder. `Import` sniffs the file so existing `.xml` palettes still load.
+
+For a dedicated editor (new / open / save `.kthemex` / `.ktheme` / `.xml`, property grid, live preview, thumbnails, collection folder), use **[Krypton Palette Author](#krypton-palette-author)**.
+## Krypton Palette Author
+Author and maintain custom palette files. File menu: New, Open, Save, Save As, Convert, Collection folder to `.ktheme`, Edit `.ktheme` collection. Populate from a builtin or extra theme, set the palette name and optional thumbnail, edit values in the property grid, and preview Krypton controls. The left tree lists a working folder (including collections as path-named themes); double-click opens a theme into the editor.
 ## KryptonPanel
 ![KryptonPanel Examples](KryptonPanel%20Examples/example.png)
 ## KryptonPrintDialog
 ![KryptonPrintDialog Example](KryptonPrintDialog%20Example/example.png)
 ## KryptonProgressBar
-![KryptonProgressBar Examples](KryptonProgressBar%20Examples/example.gif)
+![KryptonProgressBar Examples](KryptonProgressbar%20Examples/example.gif)
+![KryptonProgressBar scheme slots (Microsoft 365 Blue)](KryptonProgressbar%20Examples/example-light.png)
+![KryptonProgressBar scheme slots (Microsoft 365 Black Dark Mode)](KryptonProgressbar%20Examples/example-dark.png)
 ## KryptonPropertyGrid
 ![KryptonPropertyGridExample](KryptonPropertyGridExample/example.gif)
 ## KryptonRadioButton
 ![KryptonRadioButton Examples](KryptonRadioButton%20Examples/example.png)
+## KryptonRating
+Interactive star, heart, circle, or image ratings with Full, Half, and Exact precision, hover preview, keyboard input, and theme colours.
+## KryptonTagInput
+Issue [#3927](https://github.com/Krypton-Suite/Standard-Toolkit/issues/3927): wrap-capable tag editor with themed chips, Enter/comma commit, Backspace-to-remove, suggestions, and optional category colours.
 ## KryptonRichTextBox
 ![KryptonRichTextBox Examples](KryptonRichTextBox%20Examples/example.png)
 ## KryptonSaveFileDialog

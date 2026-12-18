@@ -80,6 +80,7 @@ partial class Main
         this.linkKryptonDropButton = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonMaskedTextBox = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonContextMenu = new Krypton.Toolkit.KryptonLinkLabel();
+        this.linkKryptonMenuBar = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonRichTextBox = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonComboBox = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonTextBox = new Krypton.Toolkit.KryptonLinkLabel();
@@ -94,6 +95,7 @@ partial class Main
         this.linkKryptonSplitContainer = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonPanel = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonPalette = new Krypton.Toolkit.KryptonLinkLabel();
+        this.linkKryptonPaletteAuthor = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonButton = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonLabel = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonGroup = new Krypton.Toolkit.KryptonLinkLabel();
@@ -190,7 +192,11 @@ partial class Main
         this.tspbDownloadStatus = new System.Windows.Forms.ToolStripProgressBar();
         this.tslVersion = new System.Windows.Forms.ToolStripStatusLabel();
         this.toolStripStatusLabel1 = new System.Windows.Forms.ToolStripStatusLabel();
+        this.linkKryptonAnalogueGauge = new Krypton.Toolkit.KryptonLinkLabel();
+        this.linkKryptonEqualizer = new Krypton.Toolkit.KryptonLinkLabel();
         this.linkKryptonToggleSwitch = new Krypton.Toolkit.KryptonLinkLabel();
+        this.linkKryptonRating = new Krypton.Toolkit.KryptonLinkLabel();
+        this.linkKryptonTagInput = new Krypton.Toolkit.KryptonLinkLabel();
         ((System.ComponentModel.ISupportInitialize)(this.kryptonPanelFill)).BeginInit();
         this.kryptonPanelFill.SuspendLayout();
         ((System.ComponentModel.ISupportInitialize)(this.pictureBoxRight)).BeginInit();
@@ -442,6 +448,10 @@ partial class Main
         // kryptonPage1
         // 
         this.kryptonPage1.AutoHiddenSlideSize = new System.Drawing.Size(150, 150);
+        this.kryptonPage1.Controls.Add(this.linkKryptonTagInput);
+        this.kryptonPage1.Controls.Add(this.linkKryptonRating);
+        this.kryptonPage1.Controls.Add(this.linkKryptonAnalogueGauge);
+        this.kryptonPage1.Controls.Add(this.linkKryptonEqualizer);
         this.kryptonPage1.Controls.Add(this.linkKryptonToggleSwitch);
         this.kryptonPage1.Controls.Add(this.linkKryptonCommandLinkButton);
         this.kryptonPage1.Controls.Add(this.klblKryptonAboutToolkit);
@@ -481,6 +491,7 @@ partial class Main
         this.kryptonPage1.Controls.Add(this.linkKryptonDropButton);
         this.kryptonPage1.Controls.Add(this.linkKryptonMaskedTextBox);
         this.kryptonPage1.Controls.Add(this.linkKryptonContextMenu);
+        this.kryptonPage1.Controls.Add(this.linkKryptonMenuBar);
         this.kryptonPage1.Controls.Add(this.linkKryptonRichTextBox);
         this.kryptonPage1.Controls.Add(this.linkKryptonComboBox);
         this.kryptonPage1.Controls.Add(this.linkKryptonTextBox);
@@ -494,6 +505,7 @@ partial class Main
         this.kryptonPage1.Controls.Add(this.linkKryptonLinkLabel);
         this.kryptonPage1.Controls.Add(this.linkKryptonSplitContainer);
         this.kryptonPage1.Controls.Add(this.linkKryptonPanel);
+        this.kryptonPage1.Controls.Add(this.linkKryptonPaletteAuthor);
         this.kryptonPage1.Controls.Add(this.linkKryptonPalette);
         this.kryptonPage1.Controls.Add(this.linkKryptonButton);
         this.kryptonPage1.Controls.Add(this.linkKryptonLabel);
@@ -993,6 +1005,19 @@ partial class Main
         this.linkKryptonContextMenu.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
         this.linkKryptonContextMenu.Values.Text = "KryptonContextMenu";
         this.linkKryptonContextMenu.LinkClicked += new System.EventHandler(this.linkKryptonContextMenu_LinkClicked);
+        //
+        // linkKryptonMenuBar
+        //
+        this.linkKryptonMenuBar.Location = new System.Drawing.Point(201, 276);
+        this.linkKryptonMenuBar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+        this.linkKryptonMenuBar.Name = "linkKryptonMenuBar";
+        this.linkKryptonMenuBar.Size = new System.Drawing.Size(140, 20);
+        this.linkKryptonMenuBar.StateCommon.AdjacentGap = 5;
+        this.linkKryptonMenuBar.TabIndex = 50;
+        this.linkKryptonMenuBar.Values.Image = ((System.Drawing.Image)(resources.GetObject("linkKryptonContextMenu.Values.Image")));
+        this.linkKryptonMenuBar.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
+        this.linkKryptonMenuBar.Values.Text = "KryptonMenuBar";
+        this.linkKryptonMenuBar.LinkClicked += new System.EventHandler(this.linkKryptonMenuBar_LinkClicked);
         // 
         // linkKryptonRichTextBox
         // 
@@ -1175,6 +1200,19 @@ partial class Main
         this.linkKryptonPalette.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
         this.linkKryptonPalette.Values.Text = "KryptonPalette";
         this.linkKryptonPalette.LinkClicked += new System.EventHandler(this.linkKryptonPalette_LinkClicked);
+        // 
+        // linkKryptonPaletteAuthor
+        // 
+        this.linkKryptonPaletteAuthor.Location = new System.Drawing.Point(607, 54);
+        this.linkKryptonPaletteAuthor.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+        this.linkKryptonPaletteAuthor.Name = "linkKryptonPaletteAuthor";
+        this.linkKryptonPaletteAuthor.Size = new System.Drawing.Size(150, 20);
+        this.linkKryptonPaletteAuthor.StateCommon.AdjacentGap = 5;
+        this.linkKryptonPaletteAuthor.TabIndex = 59;
+        this.linkKryptonPaletteAuthor.Values.Image = ((System.Drawing.Image)(resources.GetObject("linkKryptonPalette.Values.Image")));
+        this.linkKryptonPaletteAuthor.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
+        this.linkKryptonPaletteAuthor.Values.Text = "Krypton Palette Author";
+        this.linkKryptonPaletteAuthor.LinkClicked += new System.EventHandler(this.linkKryptonPaletteAuthor_LinkClicked);
         // 
         // linkKryptonButton
         // 
@@ -2276,6 +2314,30 @@ partial class Main
         this.toolStripStatusLabel1.Size = new System.Drawing.Size(10, 17);
         this.toolStripStatusLabel1.Text = ".";
         // 
+        // linkKryptonAnalogueGauge
+        // 
+        this.linkKryptonAnalogueGauge.Location = new System.Drawing.Point(802, 89);
+        this.linkKryptonAnalogueGauge.Margin = new System.Windows.Forms.Padding(2);
+        this.linkKryptonAnalogueGauge.Name = "linkKryptonAnalogueGauge";
+        this.linkKryptonAnalogueGauge.Size = new System.Drawing.Size(168, 20);
+        this.linkKryptonAnalogueGauge.TabIndex = 57;
+        this.linkKryptonAnalogueGauge.Values.Image = ((System.Drawing.Image)(resources.GetObject("kryptonLinkLabel1.Values.Image")));
+        this.linkKryptonAnalogueGauge.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
+        this.linkKryptonAnalogueGauge.Values.Text = "KryptonAnalogueGauge";
+        this.linkKryptonAnalogueGauge.LinkClicked += new System.EventHandler(this.linkKryptonAnalogueGauge_LinkClicked);
+        // 
+        // linkKryptonEqualizer
+        // 
+        this.linkKryptonEqualizer.Location = new System.Drawing.Point(802, 65);
+        this.linkKryptonEqualizer.Margin = new System.Windows.Forms.Padding(2);
+        this.linkKryptonEqualizer.Name = "linkKryptonEqualizer";
+        this.linkKryptonEqualizer.Size = new System.Drawing.Size(130, 20);
+        this.linkKryptonEqualizer.TabIndex = 59;
+        this.linkKryptonEqualizer.Values.Image = ((System.Drawing.Image)(resources.GetObject("kryptonLinkLabel1.Values.Image")));
+        this.linkKryptonEqualizer.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
+        this.linkKryptonEqualizer.Values.Text = "KryptonEqualizer";
+        this.linkKryptonEqualizer.LinkClicked += new System.EventHandler(this.linkKryptonEqualizer_LinkClicked);
+        // 
         // linkKryptonToggleSwitch
         // 
         this.linkKryptonToggleSwitch.Location = new System.Drawing.Point(802, 113);
@@ -2287,6 +2349,30 @@ partial class Main
         this.linkKryptonToggleSwitch.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
         this.linkKryptonToggleSwitch.Values.Text = "KryptonToggleSwitch";
         this.linkKryptonToggleSwitch.LinkClicked += new System.EventHandler(this.linkKryptonToggleSwitch_LinkClicked);
+        // 
+        // linkKryptonRating
+        // 
+        this.linkKryptonRating.Location = new System.Drawing.Point(802, 137);
+        this.linkKryptonRating.Margin = new System.Windows.Forms.Padding(2);
+        this.linkKryptonRating.Name = "linkKryptonRating";
+        this.linkKryptonRating.Size = new System.Drawing.Size(108, 20);
+        this.linkKryptonRating.TabIndex = 59;
+        this.linkKryptonRating.Values.Image = ((System.Drawing.Image)(resources.GetObject("kryptonLinkLabel1.Values.Image")));
+        this.linkKryptonRating.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
+        this.linkKryptonRating.Values.Text = "KryptonRating";
+        this.linkKryptonRating.LinkClicked += new System.EventHandler(this.linkKryptonRating_LinkClicked);
+        // 
+        // linkKryptonTagInput
+        // 
+        this.linkKryptonTagInput.Location = new System.Drawing.Point(802, 161);
+        this.linkKryptonTagInput.Margin = new System.Windows.Forms.Padding(2);
+        this.linkKryptonTagInput.Name = "linkKryptonTagInput";
+        this.linkKryptonTagInput.Size = new System.Drawing.Size(126, 20);
+        this.linkKryptonTagInput.TabIndex = 60;
+        this.linkKryptonTagInput.Values.Image = ((System.Drawing.Image)(resources.GetObject("kryptonLinkLabel1.Values.Image")));
+        this.linkKryptonTagInput.Values.ImageTransparentColor = System.Drawing.Color.Magenta;
+        this.linkKryptonTagInput.Values.Text = "KryptonTagInput";
+        this.linkKryptonTagInput.LinkClicked += new System.EventHandler(this.linkKryptonTagInput_LinkClicked);
         // 
         // Form1
         // 
@@ -2360,6 +2446,7 @@ partial class Main
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonSplitContainer;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonPanel;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonPalette;
+    private Krypton.Toolkit.KryptonLinkLabel linkKryptonPaletteAuthor;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonLabel;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonHeaderGroup;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonHeader;
@@ -2424,6 +2511,7 @@ partial class Main
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonRichTextBox;
     private Krypton.Toolkit.KryptonLinkLabel linkMDIApplication;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonContextMenu;
+    private Krypton.Toolkit.KryptonLinkLabel linkKryptonMenuBar;
     private Krypton.Toolkit.KryptonLinkLabel linkApplicationMenu;
     private Krypton.Toolkit.KryptonLinkLabel linkNavigatorContextMenus;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonMaskedTextBox;
@@ -2513,6 +2601,10 @@ partial class Main
     private System.Windows.Forms.ToolStripProgressBar tspbDownloadStatus;
     private System.Windows.Forms.ToolStripStatusLabel tslVersion;
     private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
+    private Krypton.Toolkit.KryptonLinkLabel linkKryptonAnalogueGauge;
+    private Krypton.Toolkit.KryptonLinkLabel linkKryptonEqualizer;
     private Krypton.Toolkit.KryptonLinkLabel linkKryptonToggleSwitch;
+    private Krypton.Toolkit.KryptonLinkLabel linkKryptonRating;
+    private Krypton.Toolkit.KryptonLinkLabel linkKryptonTagInput;
 }
 

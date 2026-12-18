@@ -1,4 +1,4 @@
-<Solution>
+﻿<Solution>
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
     <File Path="README.md" />
@@ -45,9 +45,11 @@
   <Project Path="KryptonListView Examples/KryptonListView Examples 2022.csproj" />
   <Project Path="KryptonMaskedTextBox Examples/KryptonMaskedTextBox Examples 2022.csproj" />
   <Project Path="KryptonMenuAndToolStrip Examples/KryptonMenuAndToolStrip Examples.csproj" />
+  <Project Path="KryptonMenuBar Examples/KryptonMenuBar Examples.csproj" />
   <Project Path="KryptonMessageBox Examples/KryptonMessageBox Examples 2022.csproj" />
   <Project Path="KryptonMonthCalendar Examples/KryptonMonthCalendar Examples 2022.csproj" />
   <Project Path="KryptonNumericUpDown Examples/KryptonNumericUpDown Examples 2022.csproj" />
+  <Project Path="KryptonPalette Author/KryptonPalette Author 2022.csproj" />
   <Project Path="KryptonPalette Examples/KryptonPalette Examples 2022.csproj" />
   <Project Path="KryptonPanel Examples/KryptonPanel Examples 2022.csproj" />
   <Project Path="KryptonPrintDialog Example/KryptonPrintDialog Example 2022.csproj" />
@@ -59,6 +61,8 @@
   <Project Path="KryptonTableLayoutPanel Examples/KryptonTableLayoutPanel Examples 2022.csproj" />
   <Project Path="KryptonTaskDialog Examples/KryptonTaskDialog Examples 2022.csproj" />
   <Project Path="KryptonTextBox Examples/KryptonTextBox Examples 2022.csproj" />
+  <Project Path="KryptonRating Examples/KryptonRating Examples 2022.csproj" />
+  <Project Path="Krypton Tag Input Example/Krypton Tag Input Example.csproj" />
   <Project Path="KryptonTrackBar Examples/KryptonTrackBar Examples 2022.csproj" />
   <Project Path="KryptonTreeView Examples/KryptonTreeView Examples 2022.csproj" />
   <Project Path="KryptonWebBrowser Example/KryptonWebBrowser Example 2022.csproj" />
@@ -71,4 +75,5 @@
   <Project Path="Test Text Clipping/Test Text Clipping 2022.csproj" />
   <Project Path="Three Pane Application (Basic)/Three Pane Application (Basic) 2022.csproj" />
   <Project Path="Three Pane Application (Extended)/Three Pane Application (Extended) 2022.csproj" />
+    <Project Path="Krypton Equalizer Examples/Krypton Equalizer Examples 2022.csproj" />
 </Solution>

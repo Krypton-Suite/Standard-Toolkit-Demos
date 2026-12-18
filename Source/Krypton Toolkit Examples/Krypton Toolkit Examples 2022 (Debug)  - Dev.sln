@@ -17,6 +17,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonSplitContainer Examp
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonPanel Examples 2022", "KryptonPanel Examples\KryptonPanel Examples 2022.csproj", "{2C4CB46B-3790-4150-828B-F441C44445B6}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonPalette Author 2022", "KryptonPalette Author\KryptonPalette Author 2022.csproj", "{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}"
+EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonPalette Examples 2022", "KryptonPalette Examples\KryptonPalette Examples 2022.csproj", "{5D7433EF-0FF4-435F-8DE2-FE22C5E3ECC5}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonCheckButton Examples 2022", "KryptonCheckButton Examples\KryptonCheckButton Examples 2022.csproj", "{7F71F7BA-FBBA-4758-A6C9-83110BF48166}"
@@ -93,6 +95,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonWrapLabel Examples 2
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonGroupBox Examples 2022", "KryptonGroupBox Examples\KryptonGroupBox Examples 2022.csproj", "{A21C9D69-D60C-4C05-BEC2-76BB2BEC2054}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonRating Examples 2022", "KryptonRating Examples\KryptonRating Examples 2022.csproj", "{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton Tag Input Example", "Krypton Tag Input Example\Krypton Tag Input Example.csproj", "{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}"
+EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonTrackBar Examples 2022", "KryptonTrackBar Examples\KryptonTrackBar Examples 2022.csproj", "{F2376A8F-C8B2-494F-8097-E2E208CB48FF}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonMessageBox Examples 2022", "KryptonMessageBox Examples\KryptonMessageBox Examples 2022.csproj", "{FA2D1000-8067-4DE7-85FA-6666A446FE40}"
@@ -101,7 +107,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonTaskDialog Examples 
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonInputBox Examples 2022", "KryptonInputBox Examples\KryptonInputBox Examples 2022.csproj", "{16DA7141-9737-4A0A-8A3D-F53775657C29}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{590D9BA6-7A3E-412E-870F-1F75446D9823}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Krypton.Toolkit 2022", "..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj", "{590D9BA6-7A3E-412E-870F-1F75446D9823}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonTreeView Examples 2022", "KryptonTreeView Examples\KryptonTreeView Examples 2022.csproj", "{8AA88DB8-CECE-4D99-AE61-EF89ED0E4590}"
 EndProject
@@ -170,13 +176,21 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KryptonToastNotification Ex
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonToggleSwitch Examples 2022", "KryptonToggleSwitch Examples\KryptonToggleSwitch Examples 2022.csproj", "{0542E034-0C88-4FC2-B6CF-F138A9DA7C74}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonAnalogueGauge Examples 2022", "KryptonAnalogueGauge Examples\KryptonAnalogueGauge Examples 2022.csproj", "{0AE5072E-0365-47E2-B795-8EDF2C95128E}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonToolStripMenuItem Examples 2022", "KryptonToolStripMenuItem Examples\KryptonToolStripMenuItem Examples 2022.csproj", "{FAFAB2BD-5CAF-37C3-ED6E-BC3CA3406CAF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Toolkit.Utilities", "..\..\..\Standard-Toolkit\Source\Krypton Components\Krypton.Toolkit.Utilities\Krypton.Toolkit.Utilities.csproj", "{1A9C1474-05D2-719D-7F4C-8E23DF620B35}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton.Toolkit.Utilities", "..\..\..\Standard-Toolkit\Source\Krypton Components\Utilities\Krypton.Toolkit.Utilities\Krypton.Toolkit.Utilities.csproj", "{1A9C1474-05D2-719D-7F4C-8E23DF620B35}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonErrorProvider Example", "KryptonErrorProvider Example\KryptonErrorProvider Example.csproj", "{6F22898B-7641-47AD-8880-59D550EA1362}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonButtonBadge Examples", "KryptonButtonBadge Examples\KryptonButtonBadge Examples.csproj", "{5E96B3B7-7B3A-40F7-B974-FB6497B7C3E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonMenuBar Examples", "KryptonMenuBar Examples\KryptonMenuBar Examples.csproj", "{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Krypton Equalizer Examples 2022", "Krypton Equalizer Examples\Krypton Equalizer Examples 2022.csproj", "{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KryptonCaptionForm Example", "KryptonCaptionForm Example\KryptonCaptionForm Example.csproj", "{1A7E4275-21ED-FA9E-0D4F-3DE631950157}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -257,6 +271,16 @@ Global
 		{2C4CB46B-3790-4150-828B-F441C44445B6}.Nightly|Any CPU.Build.0 = Release|Any CPU
 		{2C4CB46B-3790-4150-828B-F441C44445B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2C4CB46B-3790-4150-828B-F441C44445B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Canary|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Canary|Any CPU.Build.0 = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Installer|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Installer|Any CPU.Build.0 = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Nightly|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Nightly|Any CPU.Build.0 = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E41A92-3C8D-4F5A-9B16-8E0D2A4C7F11}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5D7433EF-0FF4-435F-8DE2-FE22C5E3ECC5}.Canary|Any CPU.ActiveCfg = Release|Any CPU
 		{5D7433EF-0FF4-435F-8DE2-FE22C5E3ECC5}.Canary|Any CPU.Build.0 = Release|Any CPU
 		{5D7433EF-0FF4-435F-8DE2-FE22C5E3ECC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -637,6 +661,26 @@ Global
 		{A21C9D69-D60C-4C05-BEC2-76BB2BEC2054}.Nightly|Any CPU.Build.0 = Release|Any CPU
 		{A21C9D69-D60C-4C05-BEC2-76BB2BEC2054}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A21C9D69-D60C-4C05-BEC2-76BB2BEC2054}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Canary|Any CPU.ActiveCfg = Release|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Canary|Any CPU.Build.0 = Release|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Installer|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Installer|Any CPU.Build.0 = Debug|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Nightly|Any CPU.ActiveCfg = Release|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Nightly|Any CPU.Build.0 = Release|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8E4A71B-9F2D-4A53-B6C1-0D8E5F4A3928}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Canary|Any CPU.ActiveCfg = Release|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Canary|Any CPU.Build.0 = Release|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Installer|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Installer|Any CPU.Build.0 = Debug|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Nightly|Any CPU.ActiveCfg = Release|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Nightly|Any CPU.Build.0 = Release|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3F7C219-8E4B-4D61-9C52-7B1E6F0A3927}.Release|Any CPU.Build.0 = Release|Any CPU
 		{F2376A8F-C8B2-494F-8097-E2E208CB48FF}.Canary|Any CPU.ActiveCfg = Release|Any CPU
 		{F2376A8F-C8B2-494F-8097-E2E208CB48FF}.Canary|Any CPU.Build.0 = Release|Any CPU
 		{F2376A8F-C8B2-494F-8097-E2E208CB48FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -987,6 +1031,16 @@ Global
 		{0542E034-0C88-4FC2-B6CF-F138A9DA7C74}.Nightly|Any CPU.Build.0 = Release|Any CPU
 		{0542E034-0C88-4FC2-B6CF-F138A9DA7C74}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0542E034-0C88-4FC2-B6CF-F138A9DA7C74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Canary|Any CPU.ActiveCfg = Release|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Canary|Any CPU.Build.0 = Release|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Installer|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Installer|Any CPU.Build.0 = Debug|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Nightly|Any CPU.ActiveCfg = Release|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Nightly|Any CPU.Build.0 = Release|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AE5072E-0365-47E2-B795-8EDF2C95128E}.Release|Any CPU.Build.0 = Release|Any CPU
 		{FAFAB2BD-5CAF-37C3-ED6E-BC3CA3406CAF}.Canary|Any CPU.ActiveCfg = Release|Any CPU
 		{FAFAB2BD-5CAF-37C3-ED6E-BC3CA3406CAF}.Canary|Any CPU.Build.0 = Release|Any CPU
 		{FAFAB2BD-5CAF-37C3-ED6E-BC3CA3406CAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -1027,6 +1081,36 @@ Global
 		{5E96B3B7-7B3A-40F7-B974-FB6497B7C3E1}.Nightly|Any CPU.Build.0 = Release|Any CPU
 		{5E96B3B7-7B3A-40F7-B974-FB6497B7C3E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5E96B3B7-7B3A-40F7-B974-FB6497B7C3E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Canary|Any CPU.ActiveCfg = Release|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Canary|Any CPU.Build.0 = Release|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Installer|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Installer|Any CPU.Build.0 = Debug|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Nightly|Any CPU.ActiveCfg = Release|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Nightly|Any CPU.Build.0 = Release|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8D4E2A1-3B5F-4C7E-9D01-2A3B4C5D6E7F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Canary|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Canary|Any CPU.Build.0 = Release|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Installer|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Installer|Any CPU.Build.0 = Debug|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Nightly|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Nightly|Any CPU.Build.0 = Release|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E4C2A1-4660-4F21-9A8B-0D1E2F3A4B5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Canary|Any CPU.ActiveCfg = Release|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Canary|Any CPU.Build.0 = Release|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Installer|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Installer|Any CPU.Build.0 = Debug|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Nightly|Any CPU.ActiveCfg = Release|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Nightly|Any CPU.Build.0 = Release|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A7E4275-21ED-FA9E-0D4F-3DE631950157}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -136,6 +136,9 @@ public partial class Main : KryptonForm
     private void linkKryptonContextMenu_LinkClicked(object sender, EventArgs e) =>
         LaunchApplication(@"Krypton Context Menu Examples");
 
+    private void linkKryptonMenuBar_LinkClicked(object sender, EventArgs e) =>
+        LaunchApplication(@"Krypton MenuBar Examples");
+
     private void linkKryptonDataGridView_LinkClicked(object sender, EventArgs e) =>
         LaunchApplication(@"Krypton Data GridView Examples");
 
@@ -177,6 +180,9 @@ public partial class Main : KryptonForm
 
     private void linkKryptonPalette_LinkClicked(object sender, EventArgs e) =>
         LaunchApplication(@"Krypton Palette Examples");
+
+    private void linkKryptonPaletteAuthor_LinkClicked(object sender, EventArgs e) =>
+        LaunchApplication(@"Krypton Palette Author");
 
     private void linkKryptonPanel_LinkClicked(object sender, EventArgs e) =>
         LaunchApplication(@"Krypton Panel Examples");
@@ -615,4 +621,12 @@ public partial class Main : KryptonForm
         => LaunchApplication(@"Ribbon And Navigator And Workspace");
 
     private void linkKryptonToggleSwitch_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Toggle Switch Examples");
+
+    private void linkKryptonAnalogueGauge_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Analogue Gauge Examples");
+
+    private void linkKryptonEqualizer_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Equalizer Examples");
+
+    private void linkKryptonRating_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Rating Examples");
+
+    private void linkKryptonTagInput_LinkClicked(object sender, EventArgs e) => LaunchApplication(@"Krypton Tag Input Example");
 }
