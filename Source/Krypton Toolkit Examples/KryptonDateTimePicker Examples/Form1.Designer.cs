@@ -47,6 +47,9 @@ partial class Form1
         this.buttonClose = new System.Windows.Forms.Button();
         this.groupBoxRibbon = new System.Windows.Forms.GroupBox();
         this.groupBoxNormal = new System.Windows.Forms.GroupBox();
+        this.groupBoxShowTime = new System.Windows.Forms.GroupBox();
+        this.labelShowTime = new System.Windows.Forms.Label();
+        this.dtpShowTime = new Krypton.Toolkit.KryptonDateTimePicker();
         this.dtpRibbonTime = new Krypton.Toolkit.KryptonDateTimePicker();
         this.buttonSpecAny2 = new Krypton.Toolkit.ButtonSpecAny();
         this.kryptonPalette = new Krypton.Toolkit.KryptonCustomPaletteBase(this.components);
@@ -60,6 +63,7 @@ partial class Form1
         this.groupBox4.SuspendLayout();
         this.groupBoxRibbon.SuspendLayout();
         this.groupBoxNormal.SuspendLayout();
+        this.groupBoxShowTime.SuspendLayout();
         this.SuspendLayout();
         // 
         // groupBoxPalette
@@ -233,7 +237,7 @@ partial class Form1
         // 
         this.buttonClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
         this.buttonClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-        this.buttonClose.Location = new System.Drawing.Point(644, 500);
+        this.buttonClose.Location = new System.Drawing.Point(644, 560);
         this.buttonClose.Name = "buttonClose";
         this.buttonClose.Size = new System.Drawing.Size(75, 23);
         this.buttonClose.TabIndex = 5;
@@ -365,11 +369,42 @@ partial class Form1
         this.dtpNormalLong.TabIndex = 0;
         this.dtpNormalLong.Enter += new System.EventHandler(this.dtp_Enter);
         // 
+        // groupBoxShowTime
+        // 
+        this.groupBoxShowTime.Controls.Add(this.labelShowTime);
+        this.groupBoxShowTime.Controls.Add(this.dtpShowTime);
+        this.groupBoxShowTime.Location = new System.Drawing.Point(12, 496);
+        this.groupBoxShowTime.Name = "groupBoxShowTime";
+        this.groupBoxShowTime.Size = new System.Drawing.Size(382, 96);
+        this.groupBoxShowTime.TabIndex = 6;
+        this.groupBoxShowTime.TabStop = false;
+        this.groupBoxShowTime.Text = "Show time";
+        // 
+        // labelShowTime
+        // 
+        this.labelShowTime.Location = new System.Drawing.Point(16, 18);
+        this.labelShowTime.Name = "labelShowTime";
+        this.labelShowTime.Size = new System.Drawing.Size(350, 32);
+        this.labelShowTime.TabIndex = 0;
+        this.labelShowTime.Text = "ShowTime is on. The closed value includes the time. Open the drop-down to change the time under the calendar.";
+        // 
+        // dtpShowTime
+        // 
+        this.dtpShowTime.Location = new System.Drawing.Point(16, 56);
+        this.dtpShowTime.Name = "dtpShowTime";
+        this.dtpShowTime.LocalCustomPalette = this.kryptonPalette;
+        this.dtpShowTime.PaletteMode = Krypton.Toolkit.PaletteMode.Custom;
+        this.dtpShowTime.ShowTime = true;
+        this.dtpShowTime.Size = new System.Drawing.Size(280, 25);
+        this.dtpShowTime.TabIndex = 1;
+        this.dtpShowTime.Enter += new System.EventHandler(this.dtp_Enter);
+        // 
         // Form1
         // 
         this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 17F);
         this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-        this.ClientSize = new System.Drawing.Size(729, 535);
+        this.ClientSize = new System.Drawing.Size(729, 610);
+        this.Controls.Add(this.groupBoxShowTime);
         this.Controls.Add(this.groupBoxRibbon);
         this.Controls.Add(this.groupBoxNormal);
         this.Controls.Add(this.buttonClose);
@@ -377,8 +412,8 @@ partial class Form1
         this.Controls.Add(this.groupBoxPalette);
         this.Font = new System.Drawing.Font("Tahoma", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
         this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-        this.MaximumSize = new System.Drawing.Size(800, 700);
-        this.MinimumSize = new System.Drawing.Size(745, 573);
+        this.MaximumSize = new System.Drawing.Size(800, 780);
+        this.MinimumSize = new System.Drawing.Size(745, 648);
         this.Name = "Form1";
         this.Text = "KryptonDateTimePicker Examples";
         this.Load += new System.EventHandler(this.Form1_Load);
@@ -387,6 +422,7 @@ partial class Form1
         this.groupBox4.ResumeLayout(false);
         this.groupBoxRibbon.ResumeLayout(false);
         this.groupBoxNormal.ResumeLayout(false);
+        this.groupBoxShowTime.ResumeLayout(false);
         this.ResumeLayout(false);
 
     }
@@ -408,6 +444,9 @@ partial class Form1
     private Krypton.Toolkit.KryptonCustomPaletteBase kryptonPalette;
     private System.Windows.Forms.GroupBox groupBoxRibbon;
     private System.Windows.Forms.GroupBox groupBoxNormal;
+    private System.Windows.Forms.GroupBox groupBoxShowTime;
+    private System.Windows.Forms.Label labelShowTime;
+    private Krypton.Toolkit.KryptonDateTimePicker dtpShowTime;
     private Krypton.Toolkit.KryptonDateTimePicker dtpRibbonTime;
     private Krypton.Toolkit.KryptonDateTimePicker dtpRibbonShort;
     private Krypton.Toolkit.KryptonDateTimePicker dtpRibbonLong;

@@ -1,6 +1,11 @@
 # ![Krypton](https://github.com/Krypton-Suite/Standard-Toolkit-Demos/blob/master/Krypton.png?raw=true) Standard Toolkit Demos - ChangeLog
 
-## 2026-11-xx - Build 2611 - November 2026
+## 2027-11-xx - Build 2711 - November 2027
+
+* Fixed the MSI installers so files install to the directory chosen in the setup wizard
+* Replaced the .NET 8 and .NET 9 installers with .NET 10, .NET 11, and .NET 12 installers
+
+## 2026-11-30 - Build 2611 - November 2026
 
 * Implemented taskbar progressbar example
 * Implemented taskbar overlay icon example

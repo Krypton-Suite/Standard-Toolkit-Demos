@@ -16,8 +16,11 @@
 	* [KryptonBorderEdge Examples](#kryptonborderedge-examples)
 	* [KryptonBreadCrumb Examples](#kryptonbreadcrumb-examples)
 	* [KryptonButton Examples](#kryptonbutton-examples)
+	* [KryptonCaptionForm](#kryptoncaptionform)
 	* [Krypton UAC Button](#krypton-uac-button)
 	* [KryptonAboutToolkit Example](#krypton-about-toolkit-example)
+	* [KryptonAnalogueGauge](#kryptonanaloguegauge)
+	* [KryptonEqualizer](#kryptonequalizer)
 	* [KryptonCheckBox Examples](#kryptoncheckbox-examples)
 	* [KryptonCheckButton Examples](#kryptoncheckbutton-examples)
 	* [KryptonCheckedListBox Examples](#kryptoncheckedlistbox-examples)
@@ -126,6 +129,13 @@ There are 2 set of solutions in these projects:
 - Automatically filled ComboBox with events to change the theme when selection changes:
 ![Krypton Theme Selector](Krypton%20Theme%20Selector/Example.png)
 
+## KryptonAnalogueGauge
+![KryptonAnalogueGauge Examples](KryptonAnalogueGauge%20Examples/example.png)
+
+## KryptonEqualizer
+![KryptonEqualizer Examples](Krypton%20Equalizer%20Examples/example-light.png)
+![KryptonEqualizer Examples dark](Krypton%20Equalizer%20Examples/example-dark.png)
+
 ## KryptonBorderEdge Examples
 ![KryptonBorderEdge Examples](KryptonBorderEdge%20Examples/example.png)
 ## KryptonBreadCrumb Examples
@@ -133,6 +143,8 @@ There are 2 set of solutions in these projects:
 ## KryptonButton Examples
 ![KryptonButton Examples](KryptonButton%20Examples/example.png)
 ![KryptonSplitButton](KryptonButton%20Examples/KryptonSplitButtonDemo.gif)
+## KryptonCaptionForm
+![KryptonCaptionForm Examples](KryptonCaptionForm%20Example/example.png)
 ## Krypton UAC Button
 ![Krypton UAC Button](Krypton%20UAC%20Button/UACButtonUsage.gif)
 ## Krypton About Toolkit Example
@@ -147,6 +159,8 @@ There are 2 set of solutions in these projects:
 ![KryptonCheckSet Examples](KryptonCheckSet%20Examples/example.png)
 ## KryptonColorButton Examples
 ![KryptonColorButton Examples](KryptonColorButton%20Examples/example.png)
+![KryptonColorButton live preview (Microsoft 365 Blue)](KryptonColorButton%20Examples/live-preview-light.png)
+![KryptonColorButton live preview (Microsoft 365 Black Dark Mode)](KryptonColorButton%20Examples/live-preview-dark.png)
 ## KryptonColorDialog
 ![KryptonColorDialog Example](KryptonColorDialog%20Example/example.png)
 ## KryptonComboBox
@@ -161,6 +175,8 @@ There are 2 set of solutions in these projects:
 ![KryptonDataGridView Examples](KryptonDataGridView%20Examples/example.gif)
 ## KryptonDateTimePicker
 ![KryptonDateTimePicker Examples](KryptonDateTimePicker%20Examples/example.png)
+![KryptonDateTimePicker ShowTime (Microsoft 365 Blue)](KryptonDateTimePicker%20Examples/example-showtime-light.png)
+![KryptonDateTimePicker ShowTime (Microsoft 365 Black Dark Mode)](KryptonDateTimePicker%20Examples/example-showtime-dark.png)
 ## KryptonDomainUpDown
 ![KryptonDomainUpDown Examples](KryptonDomainUpDown%20Examples/example.png)
 ## KryptonDropButton
@@ -171,6 +187,8 @@ There are 2 set of solutions in these projects:
 ![KryptonFontDialog Example](KryptonFontDialog%20Example/example.png)
 ## KryptonForm
 ![KryptonForm Examples](KryptonForm%20Examples/example.gif)
+
+The example inherits `KryptonCaptionForm`. A `KryptonFormCaptionItems` component hosts a button on the left and a text box on the right. Each item has its own edge. The toolbar cycles the button through left, centre, and right. For a single text box only, assign `CaptionTextBox` instead.
 ## KryptonFormFading
 ![KryptonFormFading Example](KryptonFormFading%20Example/Example.gif)
 ## KryptonGroup
@@ -229,7 +247,9 @@ Author and maintain custom palette files. File menu: New, Open, Save, Save As, C
 ## KryptonPrintDialog
 ![KryptonPrintDialog Example](KryptonPrintDialog%20Example/example.png)
 ## KryptonProgressBar
-![KryptonProgressBar Examples](KryptonProgressBar%20Examples/example.gif)
+![KryptonProgressBar Examples](KryptonProgressbar%20Examples/example.gif)
+![KryptonProgressBar scheme slots (Microsoft 365 Blue)](KryptonProgressbar%20Examples/example-light.png)
+![KryptonProgressBar scheme slots (Microsoft 365 Black Dark Mode)](KryptonProgressbar%20Examples/example-dark.png)
 ## KryptonPropertyGrid
 ![KryptonPropertyGridExample](KryptonPropertyGridExample/example.gif)
 ## KryptonRadioButton

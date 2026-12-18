@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<RootNamespace>FileOperationsExamples</RootNamespace>
+		<AssemblyName>File Operations Examples</AssemblyName>
+		<ApplicationIcon>Krypton.ico</ApplicationIcon>
+		<UseApplicationTrust>false</UseApplicationTrust>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<UseWindowsForms>true</UseWindowsForms>
+		<PlatformTarget>AnyCPU</PlatformTarget>
+		<AccelerateBuildsInVisualStudio>true</AccelerateBuildsInVisualStudio>
+		<ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+		<ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
+		<LangVersion>latest</LangVersion>
+	</PropertyGroup>
+
+	<Choose>
+		<When Condition="'$(SolutionName.Endswith(`Nuget`))'">
+			<ItemGroup>
+				<PackageReference Include="Krypton.Standard.Toolkit.Canary" Version="120.26.11.327-beta" />
+			</ItemGroup>
+		</When>
+		<Otherwise />
+	</Choose>
+
+	<PropertyGroup>
+		<OutputPath>..\..\..\Binaries\Krypton Demos\$(Configuration)\</OutputPath>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\..\..\..\Standard-Toolkit\Source\Krypton Components\Core\Krypton.Toolkit\Krypton.Toolkit 2022.csproj" />
+	  <ProjectReference Include="..\..\..\..\Standard-Toolkit\Source\Krypton Components\Utilities\Krypton.Dialogs\Krypton.Dialogs.csproj" />
+	</ItemGroup>
+
+</Project>

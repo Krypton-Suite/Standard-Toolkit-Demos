@@ -3,7 +3,7 @@
     <File Path="../.editorconfig" />
     <File Path="README.md" />
   </Folder>
-  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Krypton.Workspace/Krypton.Workspace 2022.csproj" />
+  <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Workspace/Krypton.Workspace 2022.csproj" />
   <Project Path="Docking Customized/Docking Customized 2022.csproj" />
   <Project Path="Docking Flags/Docking Flags 2022.csproj" />
   <Project Path="Docking Persistence/Docking Persistence 2022.csproj" />
