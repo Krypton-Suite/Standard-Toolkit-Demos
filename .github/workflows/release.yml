@@ -1,0 +1,135 @@
+name: Build and Release Demo Installers
+
+on:
+  push:
+    branches:
+      - master
+    tags:
+      - "v*"
+      - "Samples.*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: demos-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-package:
+    name: Build demos and WiX installers
+    runs-on: windows-2022
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout demos
+        uses: actions/checkout@v4
+        with:
+          repository: Krypton-Suite/Standard-Toolkit-Demos
+          path: Standard-Toolkit-Demos
+          persist-credentials: false
+
+      # Dev solutions use project references into a sibling Standard-Toolkit checkout.
+      - name: Checkout Standard-Toolkit
+        uses: actions/checkout@v4
+        with:
+          repository: Krypton-Suite/Standard-Toolkit
+          ref: master
+          path: Standard-Toolkit
+          persist-credentials: false
+
+      - name: Set up MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Set up .NET SDKs
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            9.0.x
+
+      - name: Cache NuGet packages
+        uses: actions/cache@v4
+        with:
+          path: ~\ .nuget\packages
+          key: ${{ runner.os }}-nuget-demos-release-${{ hashFiles('Standard-Toolkit-Demos/**/*.csproj', 'Standard-Toolkit-Demos/**/packages.config', 'Standard-Toolkit/**/*.csproj') }}
+          restore-keys: |
+            ${{ runner.os }}-nuget-demos-
+
+      - name: Build all demo solutions
+        working-directory: Standard-Toolkit-Demos
+        shell: cmd
+        run: build-all.cmd Release all off
+
+      - name: Restore WiX installer packages
+        working-directory: Standard-Toolkit-Demos
+        shell: pwsh
+        run: |
+          nuget restore Source\WixInstaller\WixInstaller.sln -PackagesDirectory Source\WixInstaller\packages -NonInteractive
+          if ($LASTEXITCODE -ne 0) {
+            throw "NuGet restore for the WiX installer solution failed."
+          }
+
+      - name: Build WiX installers
+        working-directory: Standard-Toolkit-Demos
+        shell: pwsh
+        run: |
+          msbuild Source\WixInstaller\WixInstaller.sln /m /nologo /v:minimal /restore /p:Configuration=Release /p:Platform=x86
+          if ($LASTEXITCODE -ne 0) {
+            throw "Building the WiX installer solution failed."
+          }
+
+      - name: Collect and validate MSI packages
+        working-directory: Standard-Toolkit-Demos
+        shell: pwsh
+        run: |
+          $destination = Join-Path $PWD "Binaries\Installers"
+          New-Item -ItemType Directory -Path $destination -Force | Out-Null
+
+          $packages = Get-ChildItem -Path "Source\WixInstaller" -Recurse -File -Filter "*.msi" |
+            Where-Object { $_.FullName -notmatch "[\\/]packages[\\/]" }
+
+          if (-not $packages) {
+            throw "The WiX build completed without producing any MSI packages."
+          }
+
+          foreach ($package in $packages) {
+            Copy-Item -LiteralPath $package.FullName -Destination $destination -Force
+          }
+
+          $collected = Get-ChildItem -Path $destination -File -Filter "*.msi"
+          if (-not $collected) {
+            throw "No MSI packages were collected for publishing."
+          }
+
+          Write-Host "Collected MSI packages:"
+          $collected | ForEach-Object {
+            Write-Host (" - {0} ({1:N2} MB)" -f $_.Name, ($_.Length / 1MB))
+          }
+
+      - name: Upload installer artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: krypton-demo-installers-${{ github.run_number }}
+          path: Standard-Toolkit-Demos/Binaries/Installers/*.msi
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: demo-release-build-logs-${{ github.run_number }}
+          path: Standard-Toolkit-Demos/Binaries/BuildLogs/
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          prerelease: ${{ contains(github.ref_name, '-beta') || contains(github.ref_name, '-alpha') }}
+          fail_on_unmatched_files: true
+          files: Standard-Toolkit-Demos/Binaries/Installers/*.msi
