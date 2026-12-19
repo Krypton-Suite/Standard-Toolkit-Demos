@@ -38,7 +38,13 @@ concurrency:
 
 jobs:
   build:
-    name: Build Debug and Release demo solutions
+    name: Build demo solutions (${{ matrix.configuration }})
+    strategy:
+      fail-fast: false
+      matrix:
+        configuration:
+          - Debug
+          - Release
     runs-on: windows-2022
     timeout-minutes: 90
 
@@ -80,13 +86,13 @@ jobs:
       - name: Build all demo solutions
         working-directory: Standard-Toolkit-Demos
         shell: cmd
-        run: build-all.cmd Release all off
+        run: build-all.cmd ${{ matrix.configuration }} all off
 
       - name: Upload build logs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: demo-build-logs-${{ github.run_number }}
+          name: demo-build-logs-${{ matrix.configuration }}-${{ github.run_number }}
           path: Standard-Toolkit-Demos/Binaries/BuildLogs/
           if-no-files-found: warn
           retention-days: 14
@@ -95,7 +101,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: krypton-demo-binaries-${{ github.run_number }}
-          path: Standard-Toolkit-Demos/Binaries/Krypton Demos/Release/
+          name: krypton-demo-binaries-${{ matrix.configuration }}-${{ github.run_number }}
+          path: Standard-Toolkit-Demos/Binaries/Krypton Demos/${{ matrix.configuration }}/
           if-no-files-found: warn
           retention-days: 14
