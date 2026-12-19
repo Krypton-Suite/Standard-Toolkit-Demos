@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Libraries/">
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Docking/Krypton.Docking 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Shared/Krypton.Shared/Krypton.Shared.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Utilities/Krypton.Navigator.Utilities/Krypton.Navigator.Utilities.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Navigator/Krypton.Navigator 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Ribbon/Krypton.Ribbon 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Workspace/Krypton.Workspace 2022.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="KryptonNavigatorFormIntegrator Example/KryptonNavigatorFormIntegrator Example.csproj" />
+  <Project Path="NavigatorTaskbarThumbnails Example/NavigatorTaskbarThumbnails Example.csproj" />
+</Solution>

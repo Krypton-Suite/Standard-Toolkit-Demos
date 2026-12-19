@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Libraries/">
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Shared/Krypton.Themes/Krypton.Themes.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Utilities/Krypton.Toolkit.Utilities/Krypton.Toolkit.Utilities.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Krypton Auto Text Suggestion Example/Krypton Auto Text Suggestion Example.csproj" />
+  <Project Path="Krypton Browser Control Example/Krypton Browser Control Example.csproj" />
+  <Project Path="Krypton Check Box Extended Example/Krypton Check Box Extended Example.csproj" />
+  <Project Path="Krypton Check Sum Example/Krypton Check Sum Example.csproj" />
+  <Project Path="Krypton Checked List Combo Box Example/Krypton Checked List Combo Box Example.csproj" />
+  <Project Path="Krypton Loading Circle Example/Krypton Loading Circle Example.csproj" />
+  <Project Path="Krypton Tag Input Example/Krypton Tag Input Example.csproj" />
+  <Project Path="KryptonPalette Author/KryptonPalette Author 2022.csproj" />
+  <Project Path="KryptonSearchBox Example/KryptonSearchBox Example.csproj" />
+  <Project Path="KryptonWebView2 Example/KryptonWebView2 Example.csproj" />
+</Solution>
