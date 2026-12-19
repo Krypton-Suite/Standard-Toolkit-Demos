@@ -1,0 +1,25 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Canary" />
+    <BuildType Name="Debug" />
+    <BuildType Name="Installer" />
+    <BuildType Name="LTS" />
+    <BuildType Name="Nightly" />
+    <BuildType Name="RC" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Folder Name="/Libraries/">
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
+    <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Utilities/Krypton.Graphs/Krypton.Graphs.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="KryptonTransferProgressPanel Example/KryptonTransferProgressPanel Example.csproj" Id="7eded2b7-2284-487a-803f-3968f0abb9d4">
+    <BuildType Solution="Canary|*" Project="Release" />
+    <BuildType Solution="Installer|*" Project="Debug" />
+    <BuildType Solution="LTS|*" Project="Debug" />
+    <BuildType Solution="Nightly|*" Project="Release" />
+    <BuildType Solution="RC|*" Project="Debug" />
+  </Project>
+</Solution>
