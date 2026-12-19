@@ -1,0 +1,107 @@
+name: Build Demos
+
+on:
+  pull_request:
+    branches:
+      - master
+    paths:
+      - ".github/workflows/**"
+      - "Directory.Build.props"
+      - "Directory.Build.targets"
+      - "Source/**"
+      - "build-all.cmd"
+      - "*.sln"
+      - "*.slnx"
+      - "*.props"
+      - "*.targets"
+  push:
+    branches:
+      - master
+    paths:
+      - ".github/workflows/**"
+      - "Directory.Build.props"
+      - "Directory.Build.targets"
+      - "Source/**"
+      - "build-all.cmd"
+      - "*.sln"
+      - "*.slnx"
+      - "*.props"
+      - "*.targets"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: demos-build-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build demo solutions (${{ matrix.configuration }})
+    strategy:
+      fail-fast: false
+      matrix:
+        configuration:
+          - Debug
+          - Release
+    runs-on: windows-2022
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout demos
+        uses: actions/checkout@v4
+        with:
+          repository: Krypton-Suite/Standard-Toolkit-Demos
+          path: Standard-Toolkit-Demos
+          persist-credentials: false
+
+      # Dev solutions use project references into a sibling Standard-Toolkit checkout.
+      - name: Checkout Standard-Toolkit
+        uses: actions/checkout@v4
+        with:
+          repository: Krypton-Suite/Standard-Toolkit
+          ref: master
+          path: Standard-Toolkit
+          persist-credentials: false
+
+      - name: Set up MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Set up .NET SDKs
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            9.0.x
+
+      - name: Cache NuGet packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.nuget/packages
+          key: ${{ runner.os }}-nuget-demos-${{ hashFiles('Standard-Toolkit-Demos/**/*.csproj', 'Standard-Toolkit-Demos/**/packages.config', 'Standard-Toolkit/**/*.csproj') }}
+          restore-keys: |
+            ${{ runner.os }}-nuget-demos-
+
+      - name: Build all demo solutions
+        working-directory: Standard-Toolkit-Demos
+        shell: cmd
+        run: build-all.cmd ${{ matrix.configuration }} all off
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: demo-build-logs-${{ matrix.configuration }}-${{ github.run_number }}
+          path: Standard-Toolkit-Demos/Binaries/BuildLogs/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Upload demo binaries
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: krypton-demo-binaries-${{ matrix.configuration }}-${{ github.run_number }}
+          path: Standard-Toolkit-Demos/Binaries/Krypton Demos/${{ matrix.configuration }}/
+          if-no-files-found: warn
+          retention-days: 14
