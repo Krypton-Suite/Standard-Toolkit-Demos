@@ -97,7 +97,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
-      - name: Upload Release demo binaries
+      - name: Upload demo binaries
         if: success()
         uses: actions/upload-artifact@v4
         with:
