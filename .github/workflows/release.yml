@@ -19,7 +19,7 @@ concurrency:
 jobs:
   build-and-package:
     name: Build demos and WiX installers
-    runs-on: windows-2022
+    runs-on: windows-2025
     timeout-minutes: 120
 
     steps:
@@ -40,7 +40,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up MSBuild
-        uses: microsoft/setup-msbuild@v2
+        uses: microsoft/setup-msbuild@v3
 
       - name: Set up NuGet CLI
         uses: NuGet/setup-nuget@v2
