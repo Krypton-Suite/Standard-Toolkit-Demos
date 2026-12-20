@@ -135,20 +135,14 @@ set "VS_TOOLSET="
 set "MSBUILD_PROPS="
 set "MSBUILD_NODE_OPTIONS=/m:4 /nr:false"
 
-if /i "%TOOLSET%"=="auto" call :FIND_VS2022
-if /i "%TOOLSET%"=="auto" if not defined MSBUILD call :FIND_VS2026
-if /i "%TOOLSET%"=="2026" call :FIND_VS2026
-if /i "%TOOLSET%"=="vs2026" call :FIND_VS2026
-if /i "%TOOLSET%"=="current" call :FIND_VS2026
-if /i "%TOOLSET%"=="18" call :FIND_VS2026
-if /i "%TOOLSET%"=="2022" call :FIND_VS2022
-if /i "%TOOLSET%"=="vs2022" call :FIND_VS2022
-if /i "%TOOLSET%"=="17" call :FIND_VS2022
-
-if not defined VS_TOOLSET (
-  echo ERROR: Unsupported toolset "%TOOLSET%". Use 2022, 2026, or auto.
-  set "EXIT_CODE=1"
-  goto :EXIT
+rem Discover the newest installed Visual Studio/MSBuild version.
+rem .NET 11 targeting requires a newer MSBuild than Visual Studio 2022 provides.
+set "VSWHERE=%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe"
+if exist "%VSWHERE%" (
+  for /f "usebackq delims=" %%i in (`"%VSWHERE%" -latest -products * -requires Microsoft.Component.MSBuild -find MSBuild\**\Bin\MSBuild.exe`) do set "MSBUILD=%%i"
+  if not defined MSBUILD (
+    for /f "usebackq delims=" %%i in (`"%VSWHERE%" -latest -prerelease -products * -requires Microsoft.Component.MSBuild -find MSBuild\**\Bin\MSBuild.exe`) do set "MSBUILD=%%i"
+  )
 )
 
 if defined MSBUILD (
@@ -160,9 +154,8 @@ if defined MSBUILD (
     goto :EXIT
   )
 ) else (
-  echo ERROR: Visual Studio %VS_TOOLSET% MSBuild not found. Ensure the matching Build Tools are installed.
-  set "EXIT_CODE=1"
-  goto :EXIT
+  echo ERROR: Visual Studio MSBuild not found. Ensure a supported Visual Studio Build Tools installation is available.
+  exit /b 1
 )
 
 if "%VS_TOOLSET%"=="2022" (
