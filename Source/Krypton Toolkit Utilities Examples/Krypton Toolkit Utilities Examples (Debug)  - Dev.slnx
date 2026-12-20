@@ -1,4 +1,4 @@
-<Solution>
+﻿<Solution>
   <Folder Name="/Libraries/">
     <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Core/Krypton.Toolkit/Krypton.Toolkit 2022.csproj" />
     <Project Path="../../../Standard-Toolkit/Source/Krypton Components/Shared/Krypton.Themes/Krypton.Themes.csproj" />
@@ -16,5 +16,6 @@
   <Project Path="Krypton Tag Input Example/Krypton Tag Input Example.csproj" />
   <Project Path="KryptonPalette Author/KryptonPalette Author 2022.csproj" />
   <Project Path="KryptonSearchBox Example/KryptonSearchBox Example.csproj" />
+  <Project Path="KryptonSpreadsheet Example/KryptonSpreadsheet Example.csproj" />
   <Project Path="KryptonWebView2 Example/KryptonWebView2 Example.csproj" />
 </Solution>
