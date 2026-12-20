@@ -99,8 +99,8 @@ namespace KryptonSpreadsheetExample
             this.labelHelp.AutoSize = false;
             this.labelHelp.Dock = DockStyle.Top;
             this.labelHelp.Name = "labelHelp";
-            this.labelHelp.Size = new Size(1100, 48);
-            this.labelHelp.Values.Text = "Type formulas to complete names and outline references. Column F shows SUM, SUMIF, TEXT, union, and an array constant. H2 spills SEQUENCE. I2 is LET, J2 is LAMBDA, and K shows INDIRECT, OFFSET, Stock[Qty], and FILTER.";
+            this.labelHelp.Size = new Size(1100, 36);
+            this.labelHelp.Values.Text = "Complete names as you type. F: SUM, SUMIF, TEXT, union, array. H2 spills SEQUENCE. I2 LET. J2 LAMBDA. K: INDIRECT, OFFSET, Stock[Qty], FILTER.";
             //
             // buttons
             //
