@@ -1,8 +1,9 @@
-* [Utilities Examples](#utilities-examples)
+﻿* [Utilities Examples](#utilities-examples)
   * [Krypton Bug Reporting Dialog Example](#krypton-bug-reporting-dialog-example)
   * [Krypton Exception Dialog Example](#krypton-exception-dialog-example)
   * [Krypton Loading Circle Example](#krypton-loading-circle-example)
   * [Krypton Search Box Example](#krypton-search-box-example)
+  * [Krypton Spreadsheet Example](#krypton-spreadsheet-example)
   * [Krypton Tag Input Example](#krypton-tag-input-example)
   * [Krypton WebView2 Example](#krypton-webview2-example)
 	
@@ -26,6 +27,10 @@ Animated `KryptonLoadingCircle` spinner: palette-resolved spokes when `Color` is
 
 # Krypton Search Box Example
 ![Krypton Search Box Example](KryptonSearchBox%20Example/KryptonSearchBoxExample.png)
+
+# Krypton Spreadsheet Example
+![Krypton Spreadsheet Example (light)](KryptonSpreadsheet%20Example/example-light.png)
+![Krypton Spreadsheet Example (dark)](KryptonSpreadsheet%20Example/example-dark.png)
 
 # Krypton Tag Input Example
 Wrap-capable tag editor (`KryptonTagInputControl`) with themed chips, Enter/comma commit, suggestions, and category colours.
